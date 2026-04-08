@@ -1,0 +1,12 @@
+[package]
+name = "baduk"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "baduk"
+path = "src/main.rs"
+
+[dependencies]
+sgf-parse = "4.2.8"
+clap = { version = "4", features = ["derive"] }
